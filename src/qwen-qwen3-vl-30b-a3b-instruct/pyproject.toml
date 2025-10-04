@@ -1,0 +1,15 @@
+[project]
+name = "qwen-qwen3-vl-30b-a3b-instruct"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.1",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "transformers",
+]
+
+[tool.uv.sources]
+transformers = { git = "https://github.com/huggingface/transformers" }
